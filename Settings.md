@@ -4,4 +4,4 @@
         "format": "compressed",
         "extensionName": ".min.css",
     }
-],```
+],`
